@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 220 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+
+    --primary: 212 92% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 20% 10%;
+
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 220 14% 93%;
+    --accent-foreground: 220 20% 10%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 212 92% 45%;
+
+    --radius: 0.5rem;
+
+    /* Custom tokens */
+    --sidebar-bg: 222 47% 11%;
+    --sidebar-fg: 213 31% 91%;
+    --sidebar-muted: 215 20% 65%;
+    --sidebar-active: 212 92% 45%;
+    --sidebar-hover: 222 47% 15%;
+
+    --severity-critical: 0 72% 51%;
+    --severity-warning: 38 92% 50%;
+    --severity-info: 212 92% 45%;
+    --severity-success: 142 71% 45%;
+
+    --score-excellent: 142 71% 45%;
+    --score-good: 142 50% 55%;
+    --score-fair: 38 92% 50%;
+    --score-poor: 0 72% 51%;
+
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 213 31% 91%;
+    --sidebar-primary: 212 92% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 47% 15%;
+    --sidebar-accent-foreground: 213 31% 91%;
+    --sidebar-border: 222 30% 18%;
+    --sidebar-ring: 212 92% 45%;
+
+    --font-heading: 'Inter', system-ui, sans-serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 213 31% 91%;
+
+    --card: 222 47% 9%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 222 47% 9%;
+    --popover-foreground: 213 31% 91%;
+
+    --primary: 212 92% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 222 30% 15%;
+    --secondary-foreground: 213 31% 91%;
+
+    --muted: 222 30% 15%;
+    --muted-foreground: 215 20% 55%;
+
+    --accent: 222 30% 18%;
+    --accent-foreground: 213 31% 91%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 222 30% 18%;
+    --input: 222 30% 18%;
+    --ring: 212 92% 50%;
+
+    --sidebar-bg: 222 47% 6%;
+    --sidebar-fg: 213 31% 91%;
+    --sidebar-hover: 222 47% 11%;
+
+    --sidebar-background: 222 47% 6%;
+    --sidebar-foreground: 213 31% 91%;
+    --sidebar-accent: 222 47% 11%;
+    --sidebar-accent-foreground: 213 31% 91%;
+    --sidebar-border: 222 30% 14%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  code, pre {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer utilities {
+  .text-severity-critical {
+    color: hsl(var(--severity-critical));
+  }
+  .text-severity-warning {
+    color: hsl(var(--severity-warning));
+  }
+  .text-severity-info {
+    color: hsl(var(--severity-info));
+  }
+  .text-severity-success {
+    color: hsl(var(--severity-success));
+  }
+  .bg-severity-critical {
+    background-color: hsl(var(--severity-critical));
+  }
+  .bg-severity-warning {
+    background-color: hsl(var(--severity-warning));
+  }
+  .bg-severity-info {
+    background-color: hsl(var(--severity-info));
+  }
+  .bg-severity-success {
+    background-color: hsl(var(--severity-success));
+  }
+  .bg-sidebar-dark {
+    background-color: hsl(var(--sidebar-bg));
+  }
+  .text-sidebar-light {
+    color: hsl(var(--sidebar-fg));
+  }
+}
